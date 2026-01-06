@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="projekter.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oxygen:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" type="image/x-icon" href="favicon_io (3)/favicon-32x32.png">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="diverse/logo.webp" alt="logo">
+            </a>
+        </div>
+        <nav>
+            <ul class="menu">
+                <li><a class="Projekter-menu" href="projekter.html" class="active">PROJEKTER</a></li>
+                <li><a class="Om-mig-menu" href="om-mig.html">OM MIG</a></li>
+            </ul>
+            <button class="burger">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </button>
+        </nav>
+        <script>
+            const links = document.querySelectorAll('.menu a');
+            const currentPage = location.pathname.split('/').pop() || 'index.html';
+
+            links.forEach(link => {
+                if (link.getAttribute('href') === currentPage) {
+                    link.classList.add('active');
+                }
+            });
+        </script>
+    </header>
+    <main>
+        <h1>PROJEKTER</h1>
+
+        <section class="grid_1-3">
+            <div class="projekt-billede">
+                <img src="billeder/intro.webp" alt="projekt">
+            </div>
+            <div class="projekt-mobil">
+                <h2>Tema 1</h2>
+                <h3>Intro uge</h3>
+
+
+                <button class="projekter-bt">
+                    <a class="projekter_bt" href="tema-1.html">Se tema 1 ⮕</a>
+                </button>
+            </div>
+        </section>
+
+        <section class="grid_1-3">
+            <div class="projekt-billede">
+                <img src="billeder/tema2.webp" alt="projekt">
+            </div>
+            <div class="projekt-mobil">
+                <h2>Tema 2</h2>
+                <h3>Grundlæggende web</h3>
+
+
+                <button class="projekter-bt">
+                    <a class="projekter_bt" href="tema-2.html">Se tema 2 ⮕</a>
+                </button>
+            </div>
+        </section>
+
+        <section class="grid_1-3">
+            <div class="projekt-billede">
+                <img src="billeder/tema3.webp" alt="projekt">
+            </div>
+            <div class="projekt-mobil">
+                <h2>Tema 3</h2>
+                <h3>Grundlæggende UX/UI</h3>
+
+
+                <button class="projekter-bt">
+                    <a class="projekter_bt" href="tema-3.html">Se tema 3 ⮕</a>
+                </button>
+            </div>
+        </section>
+
+        <section class="grid_1-3">
+            <div class="projekt-billede">
+                <img src="billeder/tema4.webp" alt="projekt">
+            </div>
+            <div class="projekt-mobil">
+                <h2>Tema 4</h2>
+                <h3>Grundlæggende animation</h3>
+
+                <button class="projekter-bt">
+                    <a class="projekter_bt" href="tema-4.html">Se tema 4 ⮕</a>
+                </button>
+            </div>
+        </section>
+
+        <section class="grid_1-3">
+            <div class="projekt-billede">
+                <img src="billeder/tema5.webp" alt="projekt5">
+            </div>
+            <div class="projekt-mobil">
+                <h2>Tema 5</h2>
+                <h3>Grundlæggende indhold</h3>
+
+                <button class="projekter-bt">
+                    <a class="projekter_bt" href="tema-5.html">Se tema 5 ⮕</a>
+                </button>
+            </div>
+        </section>
+
+
+        <section class="grid_1-1-1-1-1">
+            <div class="projekt-billede">
+                <img src="billeder/intro.webp" alt="introuge">
+                <h2>Tema 1</h2>
+                <h3>Intro uge</h3>
+
+
+                <button class="projekter-bt">
+                    <a class="projekter_bt" href="tema-1.html">Se tema 1 ⮕</a>
+                </button>
+            </div>
+
+            <div class="projekt-billede">
+                <img src="billeder/tema2.webp" alt="projekt">
+                <h2>Tema 2</h2>
+                <h3>Grundlæggende web</h3>
+
+
+                <button class="projekter-bt">
+                    <a class="projekter_bt" href="tema-2.html">Se tema 2 ⮕</a>
+                </button>
+            </div>
+
+            <div class="projekt-billede">
+                <img src="billeder/tema3.webp" alt="projekt">
+                <h2>Tema 3</h2>
+                <h3>Grundlæggende UX/UI</h3>
+
+                <button class="projekter-bt">
+                    <a class="projekter_bt" href="tema-3.html">Se tema 3 ⮕</a>
+                </button>
+            </div>
+
+            <div class="projekt-billede">
+                <img src="billeder/tema4.webp" alt="projekt">
+                <h2>Tema 4</h2>
+                <h3>Grundlæggende animation</h3>
+
+                <button class="projekter-bt">
+                    <a class="projekter_bt" href="tema-4.html">Se tema 4 ⮕</a>
+                </button>
+            </div>
+
+            <div class="projekt-billede">
+                <img src="billeder/tema5.webp" alt="projekt">
+                <h2>Tema 5</h2>
+                <h3>Grundlæggende indhold</h3>
+
+
+                <button class="projekter-bt">
+                    <a class="projekter_bt" href="tema-5.html">Se tema 5 ⮕</a>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-2"></footer>
+
+    <script src="menu.js"></script>
+    <script src="main.js"> </script>
+</body>
+
+</html>

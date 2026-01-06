@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="om-mig.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oxygen:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" type="image/x-icon" href="favicon_io (3)/favicon-32x32.png">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="diverse/logo.webp" alt="logo">
+            </a>
+        </div>
+        <nav>
+            <ul class="menu">
+                <li><a class="Projekter-menu" href="projekter.html">PROJEKTER</a></li>
+                <li><a class="Om-mig-menu" href="om-mig.html" class="active">OM MIG</a></li>
+            </ul>
+            <button class="burger">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </button>
+        </nav>
+        <script>
+            const links = document.querySelectorAll('.menu a');
+            const currentPage = location.pathname.split('/').pop() || 'index.html';
+
+            links.forEach(link => {
+                if (link.getAttribute('href') === currentPage) {
+                    link.classList.add('active');
+                }
+            });
+        </script>
+    </header>
+
+    <main>
+        <h1>OM MIG</h1>
+        <section class="grid_1-1">
+            <div class="om-mig">
+                <img src="billeder/portræt.webp" alt="portræt">
+            </div>
+            <div>
+                <section class="beskriv">
+                    <h2>Beskrivelse af uddannelsen:</h2>
+                    <p>Jeg er lige nu studerende på Multimedie designer uddannelsen, som er en del af EK - Københavns
+                        Erhvervsakademi. Jeg er ved at færdiggøre 1. semester på uddannelsen, som har haft fokus på
+                        mange af de basale og grundlæggende ting som multimedie designer. Her har vi arbejdet med
+                        overordnede temaer som grundlæggende web, grundlæggende UX/UI, grundlæggende animation og
+                        grundlæggende indhold.
+
+                    </p>
+                    <p>
+                        Generelt på uddannelsen lærer du at kombinere kreativitet, digitalt design og teknologi.
+                        Uddannelsen er
+                        praksisnær og projektbaseret, og du lærer
+                        at udvikle digitale løsninger som websites, apps og grafiske produktioner, samtidig med at du
+                        får kompetencer inden for brugeroplevelse (UX/UI), digital kommunikation og webværktøjer.
+                        Som multimediedesigner kan du arbejde inden for områder som webdesign, frontend-udvikling,
+                        UX/UI, digital marketing og indholdsproduktion. Uddannelsen giver desuden mulighed for
+                        videreuddannelse på professionsbachelor-niveau inden for blandt andet webudvikling, innovation,
+                        e-handel og digital
+                        konceptudvikling.
+                    </p>
+
+                </section>
+                <h2>Hvad har jeg fået ud af 1. Semester:</h2>
+                <p>Som nævnt ovenfor har 1. Semester haft fokus på de mest basale og grundlæggende ting, som man
+                    arbejder med som
+                    multimedie designer. Ved alle temaer har jeg tilegnet en masse færdigheder, hvilket
+                    jeg vil komme ind på
+                    i kapitlet under. Så det jeg har fået ud af 1. Semester udover en masse læring - det vil helt klart
+                    være at jeg er
+                    blevet meget klogere på den uddannelse jeg er startet på. Jeg har fået et meget større indblik på
+                    hvad det vil sige, at
+                    arbejde som multimediedesigner. Dette har også gjort at jeg har haft en mental ændring gennem 1.
+                    Semester - i starten
+                    var jeg meget usikker omkring valget af uddannelse, men vil sige at jeg har fået meget mere blod på
+                    tanden
+                    efterfølgende. Som det første semester er ved at være overstået er jeg blevet mere bekræftet i, at
+                    mit valg har været
+                    det rette for mig.
+                </p>
+                <p>
+                    Derudover tager jeg også en masse personligt med mig videre fra 1. Semester, da dette er en hel ny
+                    måde for mig at
+                    studere og det er helt andre arbejdsopgaver end jeg har været vant til før. Jeg har nu mere ro i mig
+                    selv omkring
+                    hvordan jeg skal tilgå denne måde at studere på.
+                    Ydermere har jeg fået mere mod på at kaste mig ud i tingene, og være åben overfor andre
+                    mennesker. Til start
+                    var jeg meget skeptisk omkring det sociale, da jeg ikke følte jeg passede ind - men har erfaret at
+                    man ikke behøver, at
+                    have samme interesser eller værdier for at kunne arbejde godt med sine
+                    studiekammerater.</p>
+        </section>
+        </div>
+        </section>
+
+        <section class="uddannelse2">
+            <section class="læring">
+                <h2>Læring</h2>
+                <p>Som nævnt tidlligere har jeg tilegnet mig en masse færdigheder til de forskellige emner, hvilket jeg
+                    også gennemgår
+                    yderligere inde under de forskellige temaer. Så mere overordnet mener jeg at den største læring er,
+                    at jeg har tilegnet
+                    de basale redskaber for at kunne producere hjemmesider og indhold dertil. Jeg har lært om en hele
+                    processen bag at lave
+                    både hjemmeside og et koncept - har lært det kræver både research og en masse overvejelser inden går
+                    videre til at
+                    producere det. Har fundet ud af hvor vigtigt det er at inddrage brugeren og teste de forskellige
+                    produkter på brugeren,
+                    da det giver en kæmpe hjælp til at skabe en god brugeroplevelse på sine produkter.
+                    Derudover har jeg også lært en masse om filformater, om hvilke overvejelser man skal have i valg af
+                    det - dermed også at
+                    bruge filer man har rettigheder til.
+                </p>
+                <p>
+                    Sidst har jeg lært nogle nye programmer at kende, da det er lidt svært at sætte ord på mine
+                    fremskridt på dem - så har
+                    jeg nedenfor prøvet at vurdere mine færdigheder i de forskellige programmer fra 1 til 5.</p>
+            </section>
+
+            <div class="stjerner">
+                <dt>Figma: ★★★☆☆</dt>
+                <dt>VS Code: ★★★☆☆</dt>
+                <dt>Github: ★★☆☆☆</dt>
+                <dt>Premiere pro: ★★☆☆☆</dt>
+                <dt>Illustrator: ★☆☆☆</dt>
+                <dt>Photoshop: ★☆☆☆☆</dt>
+            </div>
+
+
+            <div class="formstekst">
+                <h2 class="subscribe" id="omosh2">Subscribe Til Mit Newsletter!</h2>
+                <p class="subText" id="omosp3">Skriv dig op her, hvis ønsker at følge med videre i min
+                    uddannelse -
+                    så
+                    får
+                    du nyheder for hvert semester.</p>
+            </div>
+
+            <div id="form-section">
+                <form id="webform">
+
+                    <h2 class="oplysninger" id="oplysninger">Oplysninger</h2>
+
+                    <div class="names">
+                        <div class="form-field">
+                            <label for="first_name" id="fornavn">Fornavn:</label>
+                            <input type="text" id="first_name" required>
+                            <span class="fejlmeddelelse"></span>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="last_name" id="lastname">Efternavn:</label>
+                            <input type="text" id="last_name" required>
+                            <span class="fejlmeddelelse"></span>
+                        </div>
+                    </div>
+
+                    <div class="telephone">
+                        <label for="tele-num" id="nummer">Telefon nummer:</label>
+                        <input type="text" id="tele-num" required>
+                        <span class="fejlmeddelelse"></span>
+                    </div>
+
+                    <div class="mail">
+                        <label for="Email" id="mail">Email:</label>
+                        <input id="Email" type="email" name="Email" required>
+                        <span class="fejlmeddelelseemail"></span>
+                    </div>
+                </form>
+            </div>
+
+            <div>
+                <button class="button" type="submit" form="webform">SIGN UP</button>
+            </div>
+    </main>
+
+    <footer></footer>
+
+    <script src="menu.js"></script>
+</body>
+
+</html>

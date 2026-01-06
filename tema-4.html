@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portflio</title>
+
+    <link rel="stylesheet" href="tema.css">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oxygen:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" type="image/x-icon" href="favicon_io (3)/favicon-32x32.png">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="diverse/logo.webp" alt="logo">
+            </a>
+        </div>
+        <nav>
+            <ul class="menu">
+                <li><a class="Projekter-menu" href="projekter.html" class="active">PROJEKTER</a></li>
+                <li><a class="Om-mig-menu" href="om-mig.html">OM MIG</a></li>
+            </ul>
+            <button class="burger">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </button>
+        </nav>
+        <script>
+            const links = document.querySelectorAll('.menu a');
+            const currentPage = location.pathname.split('/').pop() || 'index.html';
+
+            links.forEach(link => {
+                if (link.getAttribute('href') === currentPage) {
+                    link.classList.add('active');
+                }
+            });
+        </script>
+    </header>
+
+    <main>
+        <h1>TEMA 4</h1>
+
+        <button class="luk-bt">
+            <a class="luk_bt" href="projekter.html">Tilbage til projekter X</a>
+        </button>
+        <h2 class="h2-tema">Grundlæggende animation</h2>
+        <p>I dette tema har vi berørt udvikling af brugergrænsefladen på et site, som du får udleveret.
+            Brugergrænsefladen skal udvikles med vigtige værktøjer som Adobe Illustrator, CSS og JavaScript. Der er
+            blevet
+            introduceret Adobe Illustrator og arbejdet med vektorgrafik i SVG-formatet. Derudover lærte vi også om
+            programmeringssproget JavaScript, som bruges til at håndtere funktionalitet på sitet. Sidst
+            avancerede vi færdigheder i CSS.</p>
+
+        <section class="tema-mobil">
+            <img src="billeder/proces4.webp" alt="proces4">
+            <h2>Proces</h2>
+            <p>Processen er bygget efter et princip med introducerende, teoretiske eller instruerende oplæg efterfulgt
+                af øvelser og sidst et gennemgående projekt, som løbende arbejdes på.
+            </p>
+            <p>
+                Hvis jeg udelukkende tager udgangspunkt i det gennemgående projekt, var det en proces med mange
+                forskellige steps.
+                Til start fik vi et overordnet emne, der hed “Emergency”, hvilket vi skulle lave en site ud fra. Ud fra
+                dette emne
+                lavede jeg brainstorm til både emne og målgruppe, hvor jeg efterfølgende skrev dem alle ned i 2 lister -
+                så jeg kunne
+                forbinde dem med streger (dette gjordes der tilfældigt). Meningen med dette var at finde på nogle lidt
+                alternative
+                ideer. Derfra skrev jeg de 4 bedste ideer ned, og snakkede med medstuderende og fandt frem til hvilken
+                ide jeg skulle gå
+                videre med. For at gå videre med ide udviklingsprocessen, så brugte jeg nogle forskellige metoder.
+                Herunder brugte jeg
+                crazy eights, for at finde på flere forskellige ideer inde for emnet. Jeg fandt inspiration i hvilken
+                stil mit site
+                skulle have, og sidst lavede jeg en papirs prototype og en pitch.
+            </p>
+            <p>
+                Derefter startede produktionsprocessen, for vi skulle arbejde med adobe illustrator for første gange.
+                Dette blev gjordt
+                i forlængelse med en masse undervisning i det, hvor vi til start prøvede at lave en masse forskellige
+                figurer i
+                illustrator og prøvede at lave dem til SVG’er. Da vi var lidt mere øvede i illustrator startede
+                produktionen af vores
+                figur til vores emergency site. Dette gjorde vi ved hjælp af vores papirs prototype af figuren og lavede
+                forskellige
+                layers i illustrator for at kunne bruge det som vejledning.
+            </p>
+            <p>
+                Vi brugte hermed igen processer som style tile inden vi begyndte at producere sitet. I takt med vores
+                produktion af
+                hjemmeside fik vi en masse undervisning i javascript, som blev brugbart for at lære at lave både forms
+                og light dark
+                mode på en side.
+                Noget af det som vi også brugte tid på var, at få implementeret vores SVG’er til vores site, og få lavet
+                en masse
+                forskellige animationer. Sidst gennemgik vi et par løsninger, for at se hvordan medstuderende havde løst
+                det.</p>
+
+            <img src="billeder/løsning4.webp" alt="løsning4">
+            <h2>Løsning</h2>
+            <p>Hvis jeg tager udgangspunkt i løsningen på mit emergency site, så er der ting jeg er tilfredse med og
+                ting jeg er mindre
+                tilfredse med. Nogle af tingene er grundet manglende tilstedeværelse i undervisning. Men overordnet er
+                jeg nogenlunde
+                tilfreds med både mit koncept og min SVG’er - synes det var et sjovt emne, og en god figur jeg fik
+                lavet. Hermed var
+                billeder over hele sitet meget sammenhængende og en super god rød tråd gennem sitet. Havde animationer
+                der fungerede, og
+                sitet havde gav en nogenlunde brugeroplevelse.
+            </p>
+            <p>
+                Dog var der ting som fonte, farvevalg og kontrast der var mindre godt, jeg brugte sort font og nogen
+                steder mørkerød
+                baggrundsfarve - hvilket ikke gør det svært at læse hvad der står nogen steder. Teksten blev nogle
+                steder sammenpresset
+                i mobil version. Udover det så var der hover effekter som ikke var ensartet på mine knapper, og ting som
+                dette. Sidst
+                fungere min forms ikke helt som jeg gerne ville, og min ligth/dark mode virkede slet ikke.</p>
+            <h3>Links til løsninger</h3>
+            <ul>
+                <li>Link til emergency site: https://joakimbraun.github.io/emergency_toilet/</li>
+            </ul>
+
+
+            <img src="billeder/læring4.webp" alt="læring4">
+            <h2>Læring</h2>
+            <p>Jeg havde en hel del læring i dette tema, som jeg kan tage med mig videre. For det første lærte jeg en
+                hel del om
+                skitsering og prototyper, og hvordan man kan videreudvikle på dette. Herunder bestod læringen af flere
+                processer, såsom
+                ideudviklingsmetoder og produktion i programmet adobe illustrator. Lærte nemlig de basale ting for at
+                arbejde med SVG’er
+                og implementere dem på et site.
+            </p>
+            <p>
+                Derudover lærte jeg en hel del omkring en masse funktioner for et site, hvilket omhandlede både pop up
+                vinde,
+                animationer og transitions. I forbindelse med dette lærte jeg dog ikke alt jeg ønskede, da min løsning
+                ikke var helt
+                gennemført. Lærte her hvor vigtigt det er at være til hver eneste undervisning, især i starten af en
+                læringsprocess af
+                noget.
+            </p>
+            <p>
+                Alt i alt tager jeg en hel del med mig videre, og tager rigtig meget med mig videre omkring produktion
+                af et koncept og
+                hele processen bag. Sidst er den vigtigste læring også i de fejl jeg har begået, som jeg forhåbentlig
+                kan lære noget af
+                til fremtiden.</p>
+        </section>
+
+        <section class="tema-desktop">
+            <div class="grid_1-3">
+                <div>
+                    <img src="billeder/proces4.webp" alt="proces4">
+                </div>
+                <div>
+                    <h2>Proces</h2>
+                    <p>Processen er bygget efter et princip med introducerende, teoretiske eller instruerende oplæg
+                        efterfulgt
+                        af øvelser og sidst et gennemgående projekt, som løbende arbejdes på.
+                    </p>
+                    <p>
+                        Hvis jeg udelukkende tager udgangspunkt i det gennemgående projekt, var det en proces med mange
+                        forskellige steps.
+                        Til start fik vi et overordnet emne, der hed “Emergency”, hvilket vi skulle lave en site ud fra.
+                        Ud fra
+                        dette emne
+                        lavede jeg brainstorm til både emne og målgruppe, hvor jeg efterfølgende skrev dem alle ned i 2
+                        lister -
+                        så jeg kunne
+                        forbinde dem med streger (dette gjordes der tilfældigt). Meningen med dette var at finde på
+                        nogle lidt
+                        alternative
+                        ideer. Derfra skrev jeg de 4 bedste ideer ned, og snakkede med medstuderende og fandt frem til
+                        hvilken
+                        ide jeg skulle gå
+                        videre med. For at gå videre med ide udviklingsprocessen, så brugte jeg nogle forskellige
+                        metoder.
+                        Herunder brugte jeg
+                        crazy eights, for at finde på flere forskellige ideer inde for emnet. Jeg fandt inspiration i
+                        hvilken
+                        stil mit site
+                        skulle have, og sidst lavede jeg en papirs prototype og en pitch.
+                    </p>
+                    <p>
+                        Derefter startede produktionsprocessen, for vi skulle arbejde med adobe illustrator for første
+                        gange.
+                        Dette blev gjordt
+                        i forlængelse med en masse undervisning i det, hvor vi til start prøvede at lave en masse
+                        forskellige
+                        figurer i
+                        illustrator og prøvede at lave dem til SVG’er. Da vi var lidt mere øvede i illustrator startede
+                        produktionen af vores
+                        figur til vores emergency site. Dette gjorde vi ved hjælp af vores papirs prototype af figuren
+                        og lavede
+                        forskellige
+                        layers i illustrator for at kunne bruge det som vejledning.
+                    </p>
+                    <p>
+                        Vi brugte hermed igen processer som style tile inden vi begyndte at producere sitet. I takt med
+                        vores
+                        produktion af
+                        hjemmeside fik vi en masse undervisning i javascript, som blev brugbart for at lære at lave både
+                        forms
+                        og light dark
+                        mode på en side.
+                        Noget af det som vi også brugte tid på var, at få implementeret vores SVG’er til vores site, og
+                        få lavet
+                        en masse
+                        forskellige animationer. Sidst gennemgik vi et par løsninger, for at se hvordan medstuderende
+                        havde løst
+                        det.</p>
+
+                </div>
+            </div>
+
+            <div class="grid_3-1">
+
+                <div>
+                    <h2>Løsning</h2>
+                    <p>Hvis jeg tager udgangspunkt i løsningen på mit emergency site, så er der ting jeg er tilfredse
+                        med og
+                        ting jeg er mindre
+                        tilfredse med. Nogle af tingene er grundet manglende tilstedeværelse i undervisning. Men
+                        overordnet er
+                        jeg nogenlunde
+                        tilfreds med både mit koncept og min SVG’er - synes det var et sjovt emne, og en god figur jeg
+                        fik
+                        lavet. Hermed var
+                        billeder over hele sitet meget sammenhængende og en super god rød tråd gennem sitet. Havde
+                        animationer
+                        der fungerede, og
+                        sitet havde gav en nogenlunde brugeroplevelse.
+                    </p>
+                    <p>
+                        Dog var der ting som fonte, farvevalg og kontrast der var mindre godt, jeg brugte sort font og
+                        nogen
+                        steder mørkerød
+                        baggrundsfarve - hvilket ikke gør det svært at læse hvad der står nogen steder. Teksten blev
+                        nogle
+                        steder sammenpresset
+                        i mobil version. Udover det så var der hover effekter som ikke var ensartet på mine knapper, og
+                        ting som
+                        dette. Sidst
+                        fungere min forms ikke helt som jeg gerne ville, og min ligth/dark mode virkede slet ikke.</p>
+                    <h3>Links til løsninger</h3>
+                    <ul>
+                        <li>Link til emergency site: https://joakimbraun.github.io/emergency_toilet/</li>
+                    </ul>
+                </div>
+                <div>
+                    <img src="billeder/løsning4.webp" alt="løsning4">
+                </div>
+            </div>
+
+            <div class="grid_1-3">
+                <div>
+                    <img src="billeder/læring4.webp" alt="læring4">
+                </div>
+                <div>
+                    <h2>Læring</h2>
+                    <p>Jeg havde en hel del læring i dette tema, som jeg kan tage med mig videre. For det første lærte
+                        jeg en
+                        hel del om
+                        skitsering og prototyper, og hvordan man kan videreudvikle på dette. Herunder bestod læringen af
+                        flere
+                        processer, såsom
+                        ideudviklingsmetoder og produktion i programmet adobe illustrator. Lærte nemlig de basale ting
+                        for at
+                        arbejde med SVG’er
+                        og implementere dem på et site.
+                    </p>
+                    <p>
+                        Derudover lærte jeg en hel del omkring en masse funktioner for et site, hvilket omhandlede både
+                        pop up
+                        vinde,
+                        animationer og transitions. I forbindelse med dette lærte jeg dog ikke alt jeg ønskede, da min
+                        løsning
+                        ikke var helt
+                        gennemført. Lærte her hvor vigtigt det er at være til hver eneste undervisning, især i starten
+                        af en
+                        læringsprocess af
+                        noget.
+                    </p>
+                    <p>
+                        Alt i alt tager jeg en hel del med mig videre, og tager rigtig meget med mig videre omkring
+                        produktion
+                        af et koncept og
+                        hele processen bag. Sidst er den vigtigste læring også i de fejl jeg har begået, som jeg
+                        forhåbentlig
+                        kan lære noget af
+                        til fremtiden.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="grid_1-1">
+            <button class="sidste-bt">
+                <a class="sidste_bt" href="tema-3.html">⬅ Sidste tema</a>
+            </button>
+
+            <button class="næste-bt">
+                <a class="næste_bt" href="tema-5.html">Næste tema ⮕</a>
+            </button>
+        </section>
+    </main>
+
+    <footer class="footer-2"></footer>
+
+    <script src="menu.js"></script>
+</body>
+
+</html>

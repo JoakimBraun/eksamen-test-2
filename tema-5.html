@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portflio</title>
+
+    <link rel="stylesheet" href="tema.css">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oxygen:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" type="image/x-icon" href="favicon_io (3)/favicon-32x32.png">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="diverse/logo.webp" alt="logo">
+            </a>
+        </div>
+        <nav>
+            <ul class="menu">
+                <li><a class="Projekter-menu" href="projekter.html" class="active">PROJEKTER</a></li>
+                <li><a class="Om-mig-menu" href="om-mig.html">OM MIG</a></li>
+            </ul>
+            <button class="burger">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </button>
+        </nav>
+        <script>
+            const links = document.querySelectorAll('.menu a');
+            const currentPage = location.pathname.split('/').pop() || 'index.html';
+
+            links.forEach(link => {
+                if (link.getAttribute('href') === currentPage) {
+                    link.classList.add('active');
+                }
+            });
+        </script>
+    </header>
+
+    <main>
+        <h1>TEMA 5</h1>
+
+        <button class="luk-bt">
+            <a class="luk_bt" href="projekter.html">Tilbage til projekter X</a>
+        </button>
+        <h2 class="h2-tema">Grundlæggende indhold</h2>
+        <p>Dette tema har indeholdt en grundlæggende indførsel i indholdsproduktion, herunder præproduktion, selve
+            produktionen,
+            samt postproduktion.
+            Der er hermed også blevet arbejdet med animeret vektografik (LottieFiles). Herunder har vi lært
+            grundlæggende faglige
+            begreber inden for indholdsproduktion, og benyttet de færdigheder vi havde i forvejen til til at redesigne
+            en
+            virksomheds hjemmeside.</p>
+
+        <section class="tema-mobil">
+            <img src="billeder/proces5.webp" alt="proces5">
+            <h2>Proces</h2>
+            <p>Den første del af dette tema var en produceret video, for at kunne øve sig på det og prøve kræfter af med
+                dette. Hele
+                den proces var jeg ikke med i, da jeg ikke var tilstede.
+                Den anden del af temaet var den mest væsentlige, som var en gruppeopgave der omhandlede redesign af en
+                valgt virksomheds
+                hjemmeside og indholdsproduktion hertil.
+            </p>
+            <p>
+                Denne proces var meget længerevarende, og startede første skridt med valg og aftale med virksomhed.
+                Dette blev gjort
+                sammenhængende med at gruppen lavede en kontrakt med aftaler, og fik planlagt hvilket arbejde der skulle
+                laves. Dette
+                gjorde vi ved at uddele ansvarsområder, og lave liste med alt hvad der skulle laves - hertil lavede vi
+                SCRUM løbende.
+            </p>
+            <p>
+                Vi startede som gruppe først med research delen af virksomhedens eksisterendes hjemmeside - vi fik
+                analyseret den via
+                forskellige metoder, lavet nogen tests af den og fandt så frem til hvad vi kunne tage med videre fra det
+                og bruge på
+                vores eget site.
+                Det vi fik ud af research delen tog vi med videre til vores ide udvikling. Her lavede alle
+                gruppemedlemmer hvert deres
+                moodboard, og fælles fandt vi frem til et samlet og dermed også en styletile - som efterfølgende førte
+                til nogen
+                skitser. Sammen fandt vi frem til en prototype for både mobile version og desktop version. Vi fik herfra
+                testet vores
+                prototype på en medstuderende, for at se om vi skulle ændre noget - testperson mente allerede at den
+                virkede super
+                funktionel.
+            </p>
+            <p>
+                Herefter begyndte vi på indholdsproduktion, hvor jeg tog ansvar for videoproduktion - da jeg ikke havde
+                været med til
+                det i den første del af dette tema. Sammen fik vi lavet et storyboard til den video vi ville producere,
+                så kunne få
+                produceret den hurtigst muligt. Vi besøgte derfra butikken for at tage indholdsbilleder til både
+                stopmotion og de
+                forskellige sider - her filmede vi også klips til vores video. Derfra tog jeg styring med at redigere
+                videoen, og få
+                klippet den sammen.
+            </p>
+            <p>
+                Efter indholdsproduktionen startede vi på kodning af hjemmeside, vi begyndte hver især på vores
+                ansvarsområder og fik
+                her implementeret vores indhold. Vi brugte alt hvad vi havde lært i de foregående temaer hver især, og
+                fik hjulpet
+                hinanden frem til en færdigkodet side. Siden skulle testes efterfølgende, hvor samme testperson var
+                meget positiv og hun
+                nævnte mange af de ting som vi havde håbet på. Der blev også lavet lighthouse test, som gav en god score
+                - det eneste
+                var at indlæsning af billeder, kunne have været lidt hurtigere.
+            </p>
+            <p>
+                Sidst skulle vi præsentere det hele, og se andre grupper præsentere deres - hertil skulle vi også holde
+                øje med
+                forskellige heuristikker - som vi skulle give vores mening omkring hos andre grupper. Det hele blev
+                rundet af med en
+                masse feedback og evaluering.</p>
+
+            <img src="billeder/løsning5.webp" alt="løsning5">
+            <h2>Løsning</h2>
+            <p>Med udgangspunkt taget i den redesignede hjemmeside og indholdsproduktionen dertil - så er dette tema det
+                jeg har været
+                mest stolt af. På den redesignede hjemmeside fik vi bibeholdt virksomhedens koncept, samt at udvikle en
+                del på den. Vi
+                fik implementere flere undersider, samt mere indhold og ændret lidt på deres design. Vores
+                brugergrænseoverflade
+                indeholdt mange lidt mere atypiske ting i mange farver, for netop at ramme virksomhedens koncept - dette
+                gjorde vi i
+                takt med at brugeroplevelsen stadig var intakt.
+                Med udgangspunkt taget i den redesignede hjemmeside og indholdsproduktionen dertil - så er dette tema
+                det jeg har været mest stolt af. På den redesignede hjemmeside fik vi bibeholdt virksomhedens koncept,
+                samt at udvikle en del på den. Vi fik implementere flere undersider, samt mere indhold og ændret lidt på
+                deres design. Vores brugergrænseoverflade indeholdt mange lidt mere atypiske ting i mange farver, for
+                netop at ramme virksomhedens koncept - dette gjorde vi i takt med at brugeroplevelsen stadig var intakt.
+            </p>
+            <p>
+                Alt i indholdsproduktionen er jeg også meget stolt af, der blev implementeres en masse gode billeder på
+                sitet - som bidrog til at give netop den stemning vi forsøgte. Hertil blev videoen efter min mening
+                super god, og viste meget præcist hvad virksomhedens ønskede deres butik skulle kunne. Virksomhedens
+                budskab var at man skulle suges ind i et andet univers når man træder ind i butikken, hvilket videoen
+                giver et godt indblik på.
+                Alt i indholdsproduktionen er jeg også meget stolt af, der blev implementeres en masse gode billeder på
+                sitet - som
+                bidrog til at give netop den stemning vi forsøgte. Hertil blev videoen efter min mening super god, og
+                viste meget
+                præcist hvad virksomhedens ønskede deres butik skulle kunne. Virksomhedens budskab var at man skulle
+                suges ind i et
+                andet univers når man træder ind i butikken, hvilket videoen giver et godt indblik på.</p>
+
+            <h3>Links til løsninger</h3>
+            <ul>
+                <li>Link til redesign af hjemmeside: https://vicky8484.github.io/crush_vintage_redesign/index.html</li>
+                <li>Link til produceret video: https://youtu.be/B_b2vQniIfs</li>
+            </ul>
+
+            <img src="billeder/læring5.webp" alt="læring5">
+            <h2>Læring</h2>
+            <p>Dette er nok det emne jeg har lært allermest af, jeg havde en super god gruppe hvor vi sparrede meget med
+                hinanden - og
+                lærte en hel del af de andre gruppemedlemmer.
+                Hertil lærte jeg også meget om videoproduktion, og filformater - jeg kastede mig ud i producering af
+                videoen uden den
+                store erfaring og arbejdet i et nyt program - nemlig premiere pro.
+                Jeg lærte meget af at prøve mig frem, og fandt hurtigt ud af hvad jeg synes der fungerede og ikke
+                fungerede.
+            </p>
+            <p>
+                Under videoproduktionen lærte jeg også super meget omkring lyd og lys på de forskellige klips. De
+                forskellige klips til
+                videoen var ikke særlige ensartet i deres lys. Dette krævede en del redigering, og her lærte jeg
+                virkelig hvor vigtigt
+                lys og lyd er for det samlede udtryk af det færdige indhold. Hertil var eksporten af videoen også vigtig
+                at overveje
+                grundigt, da jeg lærte meget om hvad de forskellige filformater gjorde for videoen. Her lærte jeg at
+                vælge hvad der
+                vægtede højest, om det var et mindre filformat og lavere kvalitet - eller om det var et større filformat
+                og så
+                kvaliteten var meget bedre.</p>
+        </section>
+        <section class="tema-desktop">
+            <div class="grid_1-3">
+                <div>
+                    <img src="billeder/proces5.webp" alt="proces5">
+                </div>
+                <div>
+                    <h2>Proces</h2>
+                    <p>Den første del af dette tema var en produceret video, for at kunne øve sig på det og prøve
+                        kræfter af med
+                        dette. Hele
+                        den proces var jeg ikke med i, da jeg ikke var tilstede.
+                        Den anden del af temaet var den mest væsentlige, som var en gruppeopgave der omhandlede redesign
+                        af en
+                        valgt virksomheds
+                        hjemmeside og indholdsproduktion hertil.
+                    </p>
+                    <p>
+                        Denne proces var meget længerevarende, og startede første skridt med valg og aftale med
+                        virksomhed.
+                        Dette blev gjort
+                        sammenhængende med at gruppen lavede en kontrakt med aftaler, og fik planlagt hvilket arbejde
+                        der skulle
+                        laves. Dette
+                        gjorde vi ved at uddele ansvarsområder, og lave liste med alt hvad der skulle laves - hertil
+                        lavede vi
+                        SCRUM løbende.
+                    </p>
+                    <p>
+                        Vi startede som gruppe først med research delen af virksomhedens eksisterendes hjemmeside - vi
+                        fik
+                        analyseret den via
+                        forskellige metoder, lavet nogen tests af den og fandt så frem til hvad vi kunne tage med videre
+                        fra det
+                        og bruge på
+                        vores eget site.
+                        Det vi fik ud af research delen tog vi med videre til vores ide udvikling. Her lavede alle
+                        gruppemedlemmer hvert deres
+                        moodboard, og fælles fandt vi frem til et samlet og dermed også en styletile - som efterfølgende
+                        førte
+                        til nogen
+                        skitser. Sammen fandt vi frem til en prototype for både mobile version og desktop version. Vi
+                        fik herfra
+                        testet vores
+                        prototype på en medstuderende, for at se om vi skulle ændre noget - testperson mente allerede at
+                        den
+                        virkede super
+                        funktionel.
+                    </p>
+                    <p>
+                        Herefter begyndte vi på indholdsproduktion, hvor jeg tog ansvar for videoproduktion - da jeg
+                        ikke havde
+                        været med til
+                        det i den første del af dette tema. Sammen fik vi lavet et storyboard til den video vi ville
+                        producere,
+                        så kunne få
+                        produceret den hurtigst muligt. Vi besøgte derfra butikken for at tage indholdsbilleder til både
+                        stopmotion og de
+                        forskellige sider - her filmede vi også klips til vores video. Derfra tog jeg styring med at
+                        redigere
+                        videoen, og få
+                        klippet den sammen.
+                    </p>
+                    <p>
+                        Efter indholdsproduktionen startede vi på kodning af hjemmeside, vi begyndte hver især på vores
+                        ansvarsområder og fik
+                        her implementeret vores indhold. Vi brugte alt hvad vi havde lært i de foregående temaer hver
+                        især, og
+                        fik hjulpet
+                        hinanden frem til en færdigkodet side. Siden skulle testes efterfølgende, hvor samme testperson
+                        var
+                        meget positiv og hun
+                        nævnte mange af de ting som vi havde håbet på. Der blev også lavet lighthouse test, som gav en
+                        god score
+                        - det eneste
+                        var at indlæsning af billeder, kunne have været lidt hurtigere.
+                    </p>
+                    <p>
+                        Sidst skulle vi præsentere det hele, og se andre grupper præsentere deres - hertil skulle vi
+                        også holde
+                        øje med
+                        forskellige heuristikker - som vi skulle give vores mening omkring hos andre grupper. Det hele
+                        blev
+                        rundet af med en
+                        masse feedback og evaluering.</p>
+                </div>
+            </div>
+
+            <div class="grid_3-1">
+
+                <div>
+                    <h2>Løsning</h2>
+                    <p>Med udgangspunkt taget i den redesignede hjemmeside og indholdsproduktionen dertil - så er dette
+                        tema det
+                        jeg har været
+                        mest stolt af. På den redesignede hjemmeside fik vi bibeholdt virksomhedens koncept, samt at
+                        udvikle en
+                        del på den. Vi
+                        fik implementere flere undersider, samt mere indhold og ændret lidt på deres design. Vores
+                        brugergrænseoverflade
+                        indeholdt mange lidt mere atypiske ting i mange farver, for netop at ramme virksomhedens koncept
+                        - dette
+                        gjorde vi i
+                        takt med at brugeroplevelsen stadig var intakt.
+                        Med udgangspunkt taget i den redesignede hjemmeside og indholdsproduktionen dertil - så er dette
+                        tema
+                        det jeg har været mest stolt af. På den redesignede hjemmeside fik vi bibeholdt virksomhedens
+                        koncept,
+                        samt at udvikle en del på den. Vi fik implementere flere undersider, samt mere indhold og ændret
+                        lidt på
+                        deres design. Vores brugergrænseoverflade indeholdt mange lidt mere atypiske ting i mange
+                        farver, for
+                        netop at ramme virksomhedens koncept - dette gjorde vi i takt med at brugeroplevelsen stadig var
+                        intakt.
+                    </p>
+                    <p>
+                        Alt i indholdsproduktionen er jeg også meget stolt af, der blev implementeres en masse gode
+                        billeder på
+                        sitet - som bidrog til at give netop den stemning vi forsøgte. Hertil blev videoen efter min
+                        mening
+                        super god, og viste meget præcist hvad virksomhedens ønskede deres butik skulle kunne.
+                        Virksomhedens
+                        budskab var at man skulle suges ind i et andet univers når man træder ind i butikken, hvilket
+                        videoen
+                        giver et godt indblik på.
+                        Alt i indholdsproduktionen er jeg også meget stolt af, der blev implementeres en masse gode
+                        billeder på
+                        sitet - som
+                        bidrog til at give netop den stemning vi forsøgte. Hertil blev videoen efter min mening super
+                        god, og
+                        viste meget
+                        præcist hvad virksomhedens ønskede deres butik skulle kunne. Virksomhedens budskab var at man
+                        skulle
+                        suges ind i et
+                        andet univers når man træder ind i butikken, hvilket videoen giver et godt indblik på.</p>
+
+                    <h3>Links til løsninger</h3>
+                    <ul>
+                        <li>Link til redesign af hjemmeside:
+                            https://vicky8484.github.io/crush_vintage_redesign/index.html</li>
+                        <li>Link til produceret video: https://youtu.be/B_b2vQniIfs</li>
+                    </ul>
+                </div>
+                <div>
+                    <img src="billeder/løsning5.webp" alt="løsning5">
+                </div>
+            </div>
+
+            <div class="grid_1-3">
+                <div>
+                    <img src="billeder/læring5.webp" alt="læring5">
+                </div>
+                <div>
+                    <h2>Læring</h2>
+                    <p>Dette er nok det emne jeg har lært allermest af, jeg havde en super god gruppe hvor vi sparrede
+                        meget med
+                        hinanden - og
+                        lærte en hel del af de andre gruppemedlemmer.
+                        Hertil lærte jeg også meget om videoproduktion, og filformater - jeg kastede mig ud i
+                        producering af
+                        videoen uden den
+                        store erfaring og arbejdet i et nyt program - nemlig premiere pro.
+                        Jeg lærte meget af at prøve mig frem, og fandt hurtigt ud af hvad jeg synes der fungerede og
+                        ikke
+                        fungerede.
+                    </p>
+                    <p>
+                        Under videoproduktionen lærte jeg også super meget omkring lyd og lys på de forskellige klips.
+                        De
+                        forskellige klips til
+                        videoen var ikke særlige ensartet i deres lys. Dette krævede en del redigering, og her lærte jeg
+                        virkelig hvor vigtigt
+                        lys og lyd er for det samlede udtryk af det færdige indhold. Hertil var eksporten af videoen
+                        også vigtig
+                        at overveje
+                        grundigt, da jeg lærte meget om hvad de forskellige filformater gjorde for videoen. Her lærte
+                        jeg at
+                        vælge hvad der
+                        vægtede højest, om det var et mindre filformat og lavere kvalitet - eller om det var et større
+                        filformat
+                        og så
+                        kvaliteten var meget bedre.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="grid_1-1">
+            <button class="sidste-bt">
+                <a class="sidste_bt" href="tema-4.html">⬅ Sidste tema</a>
+            </button>
+            <button class="usynlig"></button>
+        </section>
+    </main>
+
+    <footer class="footer-2"></footer>
+
+    <script src="menu.js"></script>
+</body>
+
+</html>

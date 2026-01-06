@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portflio</title>
+
+    <link rel="stylesheet" href="tema.css">
+    <link rel="stylesheet" href="style.css">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oxygen:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" type="image/x-icon" href="favicon_io (3)/favicon-32x32.png">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="diverse/logo.webp" alt="logo">
+            </a>
+        </div>
+        <nav>
+            <ul class="menu">
+                <li><a class="Projekter-menu" href="projekter.html" class="active">PROJEKTER</a></li>
+                <li><a class="Om-mig-menu" href="om-mig.html">OM MIG</a></li>
+            </ul>
+            <button class="burger">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </button>
+        </nav>
+        <script>
+            const links = document.querySelectorAll('.menu a');
+            const currentPage = location.pathname.split('/').pop() || 'index.html';
+
+            links.forEach(link => {
+                if (link.getAttribute('href') === currentPage) {
+                    link.classList.add('active');
+                }
+            });
+        </script>
+    </header>
+
+    <main>
+        <h1>TEMA 3</h1>
+        <button class="luk-bt">
+            <a class="luk_bt" href="projekter.html">Tilbage til projekter X</a>
+        </button>
+        <h2 class="h2-tema">Grundlæggende UX/UI</h2>
+        <p>Dette tema omhandler UX/UI, hvilket står User Experience (Brugeroplevelse) og User Interface
+            (Brugergrænseflade). UX
+            handler om den overordnede følelse og brugervenlighed af i dette eksempel en hjemmeside, mens UI er de
+            visuelle
+            elementer som knapper, farver, layout og fonte som brugeren interagerer med.
+            Temaet berører også emner om hvilke teorier, værktøjer og metoder du kan benytte til research, design og
+            test i en
+            digital produktudvikling. Designvalg og produktudvikling skal nemlig baseres på konkrete indsigter om reelle
+            brugere i
+            stedet umiddelbare antagelser. Hele dette tema skulle ende ud med en hjemmeside, om et emne vi selv har
+            valgt.</p>
+
+        <section class="tema-mobil">
+            <img src="billeder/proces3.webp" alt="proces3">
+            <h2>Proces</h2>
+            <p>I dette tema var processen en blanding mellem oplæg, øvelser, opgaver, samt individuelt arbejde og
+                teamarbejde.
+                Hvis jeg tager udgangspunkt i emnesitet, så var processen mere kompleks, da der var flere overvejelser
+                og processer end
+                de tidligere sites vi har lavet. I dette tema startede processen helt tilbage til udvælgelse af emne,
+                hvor jeg lavede
+                brainstorm hvorfra jeg skrev ned alle emner der havde min interesse. Derefter lavede jeg et mindmap med
+                hvad jeg mente
+                det emne kunne handle om, og så en udfoldelse af emne og målgruppe - her foretog jeg emneskift da jeg
+                mente emnet var
+                bredt og mere en forretningside. Jeg valgte et nyt emne fra min brainstorm, og startede forfra med
+                mindmap og udfoldelse
+                af emne og målgruppe. Derefter lavede jeg 5 forskellige user stories og valgte 2 af dem. Efter de valgte
+                user stories
+                begyndte min research - til start med desk research i form af, at finde lignende sider og bare generelt
+                gode sider.
+                Herefter brugte jeg field research bestående af en survey og et interview omkring emnet.
+            </p>
+            <p>
+                Da jeg havde samlet nok nyttig information, begyndte jeg på ide udviklingen. Dette gjorde jeg ved hjælp
+                af et moodboard,
+                som jeg så sammenlignede med et par andre studerende - her sparrede vi lidt med hinanden. Deres inputs
+                tog jeg med
+                videre, da jeg lavede en style tile efterfølgende. Jeg fandt frem til et tema, og begyndte på at udvikle
+                et par
+                wireframes i både Lo/Fi og Hi/Fi. Her var en del af processen også, at lave mine egne grids. Derefter
+                lavede jeg
+                digitale prototyper til både mobile version og desktop version, så jeg var klar til at kune få testet
+                det.
+                Jeg lavede både en 5 sekunders test og en tænke højt test - begge test gav mig nyttig information, såsom
+                at der manglede
+                kontrast og jeg skulle genoverveje logo. Dette tog jeg med mig videre, og fik tilrettet de ting.
+            </p>
+            <p>
+                Efterfølgende startede kodningen hvor jeg også fik implementeret flere ting end på de andre sites som
+                favicon. Her gik
+                processen størstedelen af tiden lidt nemmere, da jeg havde flere færdigheder end til de andre temaer.
+                Efter den færdigt
+                kodede side lavede jeg en lighthouse test, for at teste på hjemmesiden om var brugervenlig og sådan
+                noget som hvor
+                langsomme billederne på sitet var om at indlæse.
+            </p>
+
+            <p>Sidst skulle vi præsentere vores proces og færdige resultat som hvis det var en eksamen.</p>
+            <img src="billeder/løsning3.webp" alt="løsning3">
+            <h2>Løsning</h2>
+            <p>Den løsning jeg endte med at aflevere blev ikke præcis som jeg gerne ville, jeg havde udfordringer med
+                mine færdigheder
+                og lidt tidspres. Jeg havde problemer med nr. 2 grid på forsiden i desktop i versionen, billederne
+                forsvandt lidt ud -
+                hvilket gjorde brugeroplevelsen en del dårligere. Jeg havde også udfordringer med at fonte og padding
+                ikke var ensartet
+                gennem sitet - som påvirkede brugergrænsefladen negativt. Det var også ting som disse, som lighthouse
+                testen viste mig.
+            </p>
+            <p>
+                Udover fejlene ved siden var jeg glad for mine grids jeg havde udtænkt, og en del af det havde gode
+                elementer. Derudover
+                brugte jeg og fonte og farve som jeg synes matchede temaet godt. Der var også en god rød tråd gennem
+                farver i sitet. Så
+                der var både dårlige og gode elementer ved både brugeroplevelsen og brugergrænsefladen ved mit site.</p>
+            <h3>Links til løsninger</h3>
+            <ul>
+                <li>Link til emnesite: https://joakimbraun.github.io/energi-overskud/</li>
+
+            </ul>
+            <img src="billeder/læring3.webp" alt="læring3">
+            <h2>Læring</h2>
+            <p>I dette tema lærte jeg en hel del om processen bag det hele med at opbygge en hjemmeside, hvor der skulle
+                være godt sammenspil mellem brugeroplevelsen og brugergrænsefladen. Jeg lærte at lave research, og så
+                bruge
+                researchen videre til
+                min ide udvikling - her var det meget betydningsfuldt at jeg kunne bruge andre sites til inspiration.
+                Dog også meget
+                væsentligt at vide hvad brugere tænker omkring emnet, så jeg kan tilpasse det for at ramme målgruppen.
+            </p>
+            <p>
+                Jeg lærte en masse i idéudviklingen omkring at det ikke kun handlede om hvad jeg synes kunne være fedt,
+                men at man skal
+                have fokus på brugeren konstant og tilpasse sig dem via test.
+            </p>
+            <p>
+                I forbindelse med kodningen af siden var et problem også for mig, at det var svært at udføre de ideer
+                man havde udtænkt
+                i hovedet. Jeg indså dermed, at jeg ikke havde de færdigheder jeg ønskede i hverken UX eller UI. Dog fik
+                jeg meget ud af
+                selve processen, og fik lært nye ting såsom at lave eget logo og skabe mit eget tema/koncept.
+            </p>
+            <p>
+                Det med at kunne teste det for brugere både undervejs og til slut, bekræftede mig også bare i hvor
+                vigtigt det er at
+                gøre ens site brugervenligt - og at ideer du selv har ikke altid matcher hvad brugeren ønsker.
+                Sidst lærte jeg også meget ved processen i, at skulle præsentere hele min proces i temaet og den færdige
+                løsning for
+                andre. Det gav mig et godt indblik i at det vigtige ved processen er hvad man får ud af den.
+            </p>
+
+
+        </section>
+
+        <section class="tema-desktop">
+            <div class="grid_1-3">
+                <div>
+                    <img src="billeder/proces3.webp" alt="proces3">
+                </div>
+                <div>
+                    <h2>Proces</h2>
+                    <p>I dette tema var processen en blanding mellem oplæg, øvelser, opgaver, samt individuelt arbejde
+                        og
+                        teamarbejde.
+                        Hvis jeg tager udgangspunkt i emnesitet, så var processen mere kompleks, da der var flere
+                        overvejelser
+                        og processer end
+                        de tidligere sites vi har lavet. I dette tema startede processen helt tilbage til udvælgelse af
+                        emne,
+                        hvor jeg lavede
+                        brainstorm hvorfra jeg skrev ned alle emner der havde min interesse. Derefter lavede jeg et
+                        mindmap med
+                        hvad jeg mente
+                        det emne kunne handle om, og så en udfoldelse af emne og målgruppe - her foretog jeg emneskift
+                        da jeg
+                        mente emnet var
+                        bredt og mere en forretningside. Jeg valgte et nyt emne fra min brainstorm, og startede forfra
+                        med
+                        mindmap og udfoldelse
+                        af emne og målgruppe. Derefter lavede jeg 5 forskellige user stories og valgte 2 af dem. Efter
+                        de valgte
+                        user stories
+                        begyndte min research - til start med desk research i form af, at finde lignende sider og bare
+                        generelt
+                        gode sider.
+                        Herefter brugte jeg field research bestående af en survey og et interview omkring emnet.
+                    </p>
+                    <p>
+                        Da jeg havde samlet nok nyttig information, begyndte jeg på ide udviklingen. Dette gjorde jeg
+                        ved hjælp
+                        af et moodboard,
+                        som jeg så sammenlignede med et par andre studerende - her sparrede vi lidt med hinanden. Deres
+                        inputs
+                        tog jeg med
+                        videre, da jeg lavede en style tile efterfølgende. Jeg fandt frem til et tema, og begyndte på at
+                        udvikle
+                        et par
+                        wireframes i både Lo/Fi og Hi/Fi. Her var en del af processen også, at lave mine egne grids.
+                        Derefter
+                        lavede jeg
+                        digitale prototyper til både mobile version og desktop version, så jeg var klar til at kune få
+                        testet
+                        det.
+                        Jeg lavede både en 5 sekunders test og en tænke højt test - begge test gav mig nyttig
+                        information, såsom
+                        at der manglede
+                        kontrast og jeg skulle genoverveje logo. Dette tog jeg med mig videre, og fik tilrettet de ting.
+                    </p>
+                    <p>
+                        Efterfølgende startede kodningen hvor jeg også fik implementeret flere ting end på de andre
+                        sites som
+                        favicon. Her gik
+                        processen størstedelen af tiden lidt nemmere, da jeg havde flere færdigheder end til de andre
+                        temaer.
+                        Efter den færdigt
+                        kodede side lavede jeg en lighthouse test, for at teste på hjemmesiden om var brugervenlig og
+                        sådan
+                        noget som hvor
+                        langsomme billederne på sitet var om at indlæse.
+                    </p>
+
+                    <p>Sidst skulle vi præsentere vores proces og færdige resultat som hvis det var en eksamen.</p>
+                </div>
+            </div>
+
+            <div class="grid_3-1">
+
+                <div>
+                    <h2>Løsning</h2>
+                    <p>Den løsning jeg endte med at aflevere blev ikke præcis som jeg gerne ville, jeg havde
+                        udfordringer med
+                        mine færdigheder
+                        og lidt tidspres. Jeg havde problemer med nr. 2 grid på forsiden i desktop i versionen,
+                        billederne
+                        forsvandt lidt ud -
+                        hvilket gjorde brugeroplevelsen en del dårligere. Jeg havde også udfordringer med at fonte og
+                        padding
+                        ikke var ensartet
+                        gennem sitet - som påvirkede brugergrænsefladen negativt. Det var også ting som disse, som
+                        lighthouse
+                        testen viste mig.
+                    </p>
+                    <p>
+                        Udover fejlene ved siden var jeg glad for mine grids jeg havde udtænkt, og en del af det havde
+                        gode
+                        elementer. Derudover
+                        brugte jeg og fonte og farve som jeg synes matchede temaet godt. Der var også en god rød tråd
+                        gennem
+                        farver i sitet. Så
+                        der var både dårlige og gode elementer ved både brugeroplevelsen og brugergrænsefladen ved mit
+                        site.</p>
+
+                    <h3>Links til løsninger</h3>
+                    <ul>
+                        <li>Link til emnesite: https://joakimbraun.github.io/energi-overskud/</li>
+
+                    </ul>
+
+                </div>
+
+                <div>
+                    <img src="billeder/løsning3.webp" alt="løsning3">
+                </div>
+            </div>
+
+            <div class="grid_1-3">
+                <div>
+                    <img src="billeder/læring3.webp" alt="læring3">
+                </div>
+                <div>
+                    <h2>Læring</h2>
+                    <p>I dette tema lærte jeg en hel del om processen bag det hele med at opbygge en hjemmeside, hvor
+                        der skulle
+                        være godt sammenspil mellem brugeroplevelsen og brugergrænsefladen. Jeg lærte at lave research,
+                        og så
+                        bruge
+                        researchen videre til
+                        min ide udvikling - her var det meget betydningsfuldt at jeg kunne bruge andre sites til
+                        inspiration.
+                        Dog også meget
+                        væsentligt at vide hvad brugere tænker omkring emnet, så jeg kan tilpasse det for at ramme
+                        målgruppen.
+                    </p>
+                    <p>
+                        Jeg lærte en masse i idéudviklingen omkring at det ikke kun handlede om hvad jeg synes kunne
+                        være fedt,
+                        men at man skal
+                        have fokus på brugeren konstant og tilpasse sig dem via test.
+                    </p>
+                    <p>
+                        I forbindelse med kodningen af siden var et problem også for mig, at det var svært at udføre de
+                        ideer
+                        man havde udtænkt
+                        i hovedet. Jeg indså dermed, at jeg ikke havde de færdigheder jeg ønskede i hverken UX eller UI.
+                        Dog fik
+                        jeg meget ud af
+                        selve processen, og fik lært nye ting såsom at lave eget logo og skabe mit eget tema/koncept.
+                    </p>
+                    <p>
+                        Det med at kunne teste det for brugere både undervejs og til slut, bekræftede mig også bare i
+                        hvor
+                        vigtigt det er at
+                        gøre ens site brugervenligt - og at ideer du selv har ikke altid matcher hvad brugeren ønsker.
+                        Sidst lærte jeg også meget ved processen i, at skulle præsentere hele min proces i temaet og den
+                        færdige
+                        løsning for
+                        andre. Det gav mig et godt indblik i at det vigtige ved processen er hvad man får ud af den.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="grid_1-1">
+            <button class="sidste-bt">
+                <a class="sidste_bt" href="tema-2.html">⬅ Sidste tema</a>
+            </button>
+
+            <button class="næste-bt">
+                <a class="næste_bt" href="tema-4.html">Næste tema ⮕</a>
+            </button>
+        </section>
+    </main>
+
+    <footer class="footer-2"></footer>
+
+    <script src="menu.js"></script>
+</body>
+
+</html>
